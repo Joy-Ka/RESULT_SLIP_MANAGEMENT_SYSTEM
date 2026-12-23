@@ -9,7 +9,7 @@ namespace RESULT_SLIP_MANAGEMENT_SYSTEM
     {
 
         // Declaring the Database Connection String
-        private const string ConnString = "server = localhost; port = 3307; database = result_slip_management; username = root; password = ; ";
+        private const string ConnString = "server = localhost; port = 3307; database = result_slip_management; username = root; password = Jace102020.; ";
 
         public frmInput_Details()
         {
